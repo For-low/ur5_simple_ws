@@ -1,0 +1,61 @@
+<?xml version="1.0"?>
+<robot name="simple_ur5e_workcell" xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+  <!-- Import the UR5e robot macro -->
+  <xacro:include filename="$(find ur_description)/urdf/ur_macro.xacro"/>
+
+  <!-- World Link -->
+  <link name="world"/>
+
+  <!-- Table Link -->
+  <link name="table">
+    <visual>
+      <geometry><box size="1.2 1.2 0.05"/></geometry>
+      <origin xyz="0 0 -0.025" rpy="0 0 0"/>
+      <material name="LightWood"><color rgba="0.7 0.5 0.3 1.0"/></material>
+    </visual>
+    <collision>
+      <geometry><box size="1.2 1.2 0.05"/></geometry>
+      <origin xyz="0 0 -0.025" rpy="0 0 0"/>
+    </collision>
+  </link>
+
+  <joint name="world_to_table" type="fixed">
+    <parent link="world"/>
+    <child link="table"/>
+    <origin xyz="0 0 0.75" rpy="0 0 0"/>
+  </joint>
+
+  <!-- UR5e Robot Arm -->
+  <xacro:ur_robot
+      name="ur"
+      tf_prefix=""
+      parent="table"
+      joint_limits_parameters_file="$(find ur_description)/config/ur5e/joint_limits.yaml"
+      kinematics_parameters_file="$(find ur_description)/config/ur5e/default_kinematics.yaml"
+      physical_parameters_file="$(find ur_description)/config/ur5e/physical_parameters.yaml"
+      visual_parameters_file="$(find ur_description)/config/ur5e/visual_parameters.yaml">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+  </xacro:ur_robot>
+
+  <!-- Simple Box Gripper -->
+  <link name="gripper_block">
+    <visual>
+      <geometry><box size="0.05 0.15 0.1"/></geometry>
+    </visual>
+    <collision>
+      <geometry><box size="0.05 0.15 0.1"/></geometry>
+    </collision>
+    <inertial>
+      <mass value="0.5"/>
+      <inertia ixx="0.01" ixy="0" ixz="0" iyy="0.01" iyz="0" izz="0.01"/>
+    </inertial>
+  </link>
+
+  <joint name="tool0_to_gripper_block" type="fixed">
+    <parent link="tool0"/>
+    <child link="gripper_block"/>
+    <origin xyz="0 0 0.05" rpy="0 0 0"/> <!-- Center of the block attached to tool0 -->
+  </joint>
+
+</robot>

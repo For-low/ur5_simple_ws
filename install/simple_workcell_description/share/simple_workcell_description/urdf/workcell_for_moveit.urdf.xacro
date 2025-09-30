@@ -1,0 +1,88 @@
+<?xml version="1.0"?>
+<robot name="ur5e_workcell_defensive" xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+    <!-- Import the main UR robot macro -->
+    <xacro:include filename="$(find ur_description)/urdf/ur_macro.xacro" />
+
+    <!-- ======================= DECLARE ALL ARGUMENTS ======================= -->
+    <!-- We will use a fixed ur_type for simplicity in this file -->
+    <xacro:property name="ur_type" value="ur5e" />
+
+    <!-- Basic Robot Info -->
+    <xacro:arg name="name" default="ur" />
+    <xacro:arg name="tf_prefix" default="" />
+
+    <!-- Kinematics Files -->
+    <xacro:arg name="kinematics_params" default="$(find ur_description)/config/$(arg ur_type)/default_kinematics.yaml"/>
+    <xacro:arg name="physical_params" default="$(find ur_description)/config/$(arg ur_type)/physical_parameters.yaml"/>
+    <xacro:arg name="visual_params" default="$(find ur_description)/config/$(arg ur_type)/visual_parameters.yaml"/>
+    <xacro:arg name="joint_limit_params" default="$(find ur_description)/config/$(arg ur_type)/joint_limits.yaml"/>
+
+    <!-- Controller and Hardware Interface -->
+    <xacro:arg name="transmission_hw_interface" default="hardware_interface/PositionJointInterface"/>
+    <xacro:arg name="use_fake_hardware" default="true" />
+    <xacro:arg name="robot_ip" default="0.0.0.0" />
+    <xacro:arg name="headless_mode" default="false" />
+
+    <!-- Safety Limits -->
+    <xacro:arg name="safety_limits" default="true"/>
+    <xacro:arg name="safety_pos_margin" default="0.15"/>
+    <xacro:arg name="safety_k_position" default="20"/>
+
+    <!-- ======================= DEFINE THE WORKCELL GEOMETRY ======================= -->
+    <link name="world" />
+    <link name="table">
+      <visual>
+        <geometry><box size="1.2 1.2 0.05"/></geometry>
+        <origin xyz="0 0 -0.025" rpy="0 0 0"/>
+        <material name="LightWood"><color rgba="0.7 0.5 0.3 1.0"/></material>
+      </visual>
+      <collision>
+        <geometry><box size="1.2 1.2 0.05"/></geometry>
+        <origin xyz="0 0 -0.025" rpy="0 0 0"/>
+      </collision>
+    </link>
+    <joint name="world_to_table" type="fixed">
+      <parent link="world"/>
+      <child link="table"/>
+      <origin xyz="0 0 0.75" rpy="0 0 0"/>
+    </joint>
+    <link name="gripper_block">
+      <visual>
+        <geometry><box size="0.05 0.15 0.1"/></geometry>
+      </visual>
+      <collision>
+        <geometry><box size="0.05 0.15 0.1"/></geometry>
+      </collision>
+      <inertial>
+        <mass value="0.5"/>
+        <inertia ixx="0.01" ixy="0" ixz="0" iyy="0.01" iyz="0" izz="0.01"/>
+      </inertial>
+    </link>
+
+    <!-- ======================= INSTANTIATE THE ROBOT ======================= -->
+    <xacro:ur_robot
+      name="$(arg name)"
+      tf_prefix="$(arg tf_prefix)"
+      parent="table"
+      joint_limits_parameters_file="$(arg joint_limit_params)"
+      kinematics_parameters_file="$(arg kinematics_params)"
+      physical_parameters_file="$(arg physical_params)"
+      visual_parameters_file="$(arg visual_params)"
+      transmission_hw_interface="$(arg transmission_hw_interface)"
+      safety_limits="$(arg safety_limits)"
+      safety_pos_margin="$(arg safety_pos_margin)"
+      safety_k_position="$(arg safety_k_position)"
+      use_fake_hardware="$(arg use_fake_hardware)"
+      robot_ip="$(arg robot_ip)"
+      headless_mode="$(arg headless_mode)"
+      >
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+    </xacro:ur_robot>
+
+    <joint name="tool0_to_gripper_block" type="fixed">
+      <parent link="tool0"/>
+      <child link="gripper_block"/>
+      <origin xyz="0 0 0.05" rpy="0 0 0"/>
+    </joint>
+</robot>

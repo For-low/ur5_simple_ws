@@ -1,0 +1,124 @@
+[0.013s] Invoking command in '/home/asl-u22/ur5_simple_ws/build/ur_controllers': CMAKE_PREFIX_PATH=/home/asl-u22/ur5_simple_ws/install/ur_dashboard_msgs:/home/asl-u22/ur5_simple_ws/install/simple_workcell_moveit_config:/home/asl-u22/ur5_simple_ws/install/ur:/home/asl-u22/ur5_simple_ws/install/ur_calibration:/home/asl-u22/ur5_simple_ws/install/ur_robot_driver:/home/asl-u22/ur5_simple_ws/install/ur_bringup:/home/asl-u22/ur5_simple_ws/install/ur_controllers:/home/asl-u22/ur5_simple_ws/install/ur_moveit_config:/home/asl-u22/ur5_simple_ws/install/simple_workcell_description:/opt/ros/humble LD_LIBRARY_PATH=/home/asl-u22/ur5_simple_ws/install/ur_dashboard_msgs/lib:/home/asl-u22/ur5_simple_ws/install/ur_robot_driver/lib:/home/asl-u22/ur5_simple_ws/install/ur_controllers/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/asl-u22/ur5_simple_ws/build/ur_controllers -- -j16 -l16
+[0.056s] [  5%] Built target speed_scaling_state_broadcaster_parameters
+[0.056s] [ 11%] Built target tool_contact_controller_parameters
+[0.057s] [ 17%] Built target scaled_joint_trajectory_controller_parameters
+[0.057s] [ 23%] Built target force_mode_controller_parameters
+[0.058s] [ 29%] Built target gpio_controller_parameters
+[0.058s] [ 35%] Built target freedrive_mode_controller_parameters
+[0.058s] [ 41%] Built target ur_configuration_controller_parameters
+[0.059s] [ 50%] Built target gmock
+[0.059s] [ 55%] Built target passthrough_trajectory_controller_parameters
+[0.061s] [ 61%] Built target gmock_main
+[0.088s] [ 88%] Built target ur_controllers
+[0.108s] [ 94%] Built target test_load_force_mode_controller
+[0.108s] [100%] Built target test_load_freedrive_mode_controller
+[0.117s] Invoked command in '/home/asl-u22/ur5_simple_ws/build/ur_controllers' returned '0': CMAKE_PREFIX_PATH=/home/asl-u22/ur5_simple_ws/install/ur_dashboard_msgs:/home/asl-u22/ur5_simple_ws/install/simple_workcell_moveit_config:/home/asl-u22/ur5_simple_ws/install/ur:/home/asl-u22/ur5_simple_ws/install/ur_calibration:/home/asl-u22/ur5_simple_ws/install/ur_robot_driver:/home/asl-u22/ur5_simple_ws/install/ur_bringup:/home/asl-u22/ur5_simple_ws/install/ur_controllers:/home/asl-u22/ur5_simple_ws/install/ur_moveit_config:/home/asl-u22/ur5_simple_ws/install/simple_workcell_description:/opt/ros/humble LD_LIBRARY_PATH=/home/asl-u22/ur5_simple_ws/install/ur_dashboard_msgs/lib:/home/asl-u22/ur5_simple_ws/install/ur_robot_driver/lib:/home/asl-u22/ur5_simple_ws/install/ur_controllers/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/asl-u22/ur5_simple_ws/build/ur_controllers -- -j16 -l16
+[0.119s] Invoking command in '/home/asl-u22/ur5_simple_ws/build/ur_controllers': CMAKE_PREFIX_PATH=/home/asl-u22/ur5_simple_ws/install/ur_dashboard_msgs:/home/asl-u22/ur5_simple_ws/install/simple_workcell_moveit_config:/home/asl-u22/ur5_simple_ws/install/ur:/home/asl-u22/ur5_simple_ws/install/ur_calibration:/home/asl-u22/ur5_simple_ws/install/ur_robot_driver:/home/asl-u22/ur5_simple_ws/install/ur_bringup:/home/asl-u22/ur5_simple_ws/install/ur_controllers:/home/asl-u22/ur5_simple_ws/install/ur_moveit_config:/home/asl-u22/ur5_simple_ws/install/simple_workcell_description:/opt/ros/humble LD_LIBRARY_PATH=/home/asl-u22/ur5_simple_ws/install/ur_dashboard_msgs/lib:/home/asl-u22/ur5_simple_ws/install/ur_robot_driver/lib:/home/asl-u22/ur5_simple_ws/install/ur_controllers/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/asl-u22/ur5_simple_ws/build/ur_controllers
+[0.125s] -- Install configuration: ""
+[0.125s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers
+[0.125s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/gpio_controller_parameters.hpp
+[0.125s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/scaled_joint_trajectory_controller_parameters.hpp
+[0.125s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/tool_contact_controller_parameters.hpp
+[0.125s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/passthrough_trajectory_controller_parameters.hpp
+[0.125s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/ur_configuration_controller_parameters.hpp
+[0.126s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/force_mode_controller_parameters.hpp
+[0.126s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/freedrive_mode_controller_parameters.hpp
+[0.126s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/speed_scaling_state_broadcaster_parameters.hpp
+[0.126s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers
+[0.126s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/gpio_controller_parameters.hpp
+[0.126s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/scaled_joint_trajectory_controller_parameters.hpp
+[0.126s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/tool_contact_controller_parameters.hpp
+[0.126s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/passthrough_trajectory_controller_parameters.hpp
+[0.126s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/ur_configuration_controller_parameters.hpp
+[0.126s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/force_mode_controller_parameters.hpp
+[0.126s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/freedrive_mode_controller_parameters.hpp
+[0.126s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/speed_scaling_state_broadcaster_parameters.hpp
+[0.126s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers
+[0.126s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/gpio_controller_parameters.hpp
+[0.126s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/scaled_joint_trajectory_controller_parameters.hpp
+[0.126s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/tool_contact_controller_parameters.hpp
+[0.126s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/passthrough_trajectory_controller_parameters.hpp
+[0.127s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/ur_configuration_controller_parameters.hpp
+[0.127s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/force_mode_controller_parameters.hpp
+[0.127s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/freedrive_mode_controller_parameters.hpp
+[0.127s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/speed_scaling_state_broadcaster_parameters.hpp
+[0.127s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers
+[0.127s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/gpio_controller_parameters.hpp
+[0.127s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/scaled_joint_trajectory_controller_parameters.hpp
+[0.127s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/tool_contact_controller_parameters.hpp
+[0.127s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/passthrough_trajectory_controller_parameters.hpp
+[0.127s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/ur_configuration_controller_parameters.hpp
+[0.127s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/force_mode_controller_parameters.hpp
+[0.127s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/freedrive_mode_controller_parameters.hpp
+[0.127s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/speed_scaling_state_broadcaster_parameters.hpp
+[0.127s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers
+[0.127s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/gpio_controller_parameters.hpp
+[0.127s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/scaled_joint_trajectory_controller_parameters.hpp
+[0.127s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/tool_contact_controller_parameters.hpp
+[0.128s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/passthrough_trajectory_controller_parameters.hpp
+[0.128s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/ur_configuration_controller_parameters.hpp
+[0.128s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/force_mode_controller_parameters.hpp
+[0.128s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/freedrive_mode_controller_parameters.hpp
+[0.128s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/speed_scaling_state_broadcaster_parameters.hpp
+[0.128s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers
+[0.128s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/gpio_controller_parameters.hpp
+[0.128s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/scaled_joint_trajectory_controller_parameters.hpp
+[0.128s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/tool_contact_controller_parameters.hpp
+[0.128s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/passthrough_trajectory_controller_parameters.hpp
+[0.128s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/ur_configuration_controller_parameters.hpp
+[0.128s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/force_mode_controller_parameters.hpp
+[0.128s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/freedrive_mode_controller_parameters.hpp
+[0.128s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/speed_scaling_state_broadcaster_parameters.hpp
+[0.128s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers
+[0.128s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/gpio_controller_parameters.hpp
+[0.128s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/scaled_joint_trajectory_controller_parameters.hpp
+[0.129s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/tool_contact_controller_parameters.hpp
+[0.129s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/passthrough_trajectory_controller_parameters.hpp
+[0.129s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/ur_configuration_controller_parameters.hpp
+[0.129s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/force_mode_controller_parameters.hpp
+[0.129s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/freedrive_mode_controller_parameters.hpp
+[0.129s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/speed_scaling_state_broadcaster_parameters.hpp
+[0.129s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers
+[0.129s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/gpio_controller_parameters.hpp
+[0.129s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/scaled_joint_trajectory_controller_parameters.hpp
+[0.130s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/tool_contact_controller_parameters.hpp
+[0.130s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/passthrough_trajectory_controller_parameters.hpp
+[0.130s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/ur_configuration_controller_parameters.hpp
+[0.130s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/force_mode_controller_parameters.hpp
+[0.130s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/freedrive_mode_controller_parameters.hpp
+[0.130s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/speed_scaling_state_broadcaster_parameters.hpp
+[0.130s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/share/ur_controllers/controller_plugins.xml
+[0.130s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/lib/libur_controllers.so
+[0.130s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include
+[0.130s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers
+[0.130s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/scaled_joint_trajectory_controller.hpp
+[0.130s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/ur_configuration_controller.hpp
+[0.130s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/tool_contact_controller.hpp
+[0.130s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/passthrough_trajectory_controller.hpp
+[0.130s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/gpio_controller.hpp
+[0.130s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/freedrive_mode_controller.hpp
+[0.130s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/speed_scaling_state_broadcaster.hpp
+[0.130s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/include/ur_controllers/force_mode_controller.hpp
+[0.130s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/share/ur_controllers/controller_plugins.xml
+[0.130s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/share/ur_controllers/environment/library_path.sh
+[0.130s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/share/ur_controllers/environment/library_path.dsv
+[0.130s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/share/ament_index/resource_index/package_run_dependencies/ur_controllers
+[0.130s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/share/ament_index/resource_index/parent_prefix_path/ur_controllers
+[0.130s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/share/ur_controllers/environment/ament_prefix_path.sh
+[0.131s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/share/ur_controllers/environment/ament_prefix_path.dsv
+[0.131s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/share/ur_controllers/environment/path.sh
+[0.131s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/share/ur_controllers/environment/path.dsv
+[0.131s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/share/ur_controllers/local_setup.bash
+[0.131s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/share/ur_controllers/local_setup.sh
+[0.131s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/share/ur_controllers/local_setup.zsh
+[0.131s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/share/ur_controllers/local_setup.dsv
+[0.131s] -- Installing: /home/asl-u22/ur5_simple_ws/install/ur_controllers/share/ur_controllers/package.dsv
+[0.131s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/share/ament_index/resource_index/packages/ur_controllers
+[0.131s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/share/ament_index/resource_index/controller_interface__pluginlib__plugin/ur_controllers
+[0.131s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/share/ur_controllers/cmake/ament_cmake_export_dependencies-extras.cmake
+[0.131s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/share/ur_controllers/cmake/ament_cmake_export_include_directories-extras.cmake
+[0.131s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/share/ur_controllers/cmake/ament_cmake_export_libraries-extras.cmake
+[0.131s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/share/ur_controllers/cmake/ur_controllersConfig.cmake
+[0.131s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/share/ur_controllers/cmake/ur_controllersConfig-version.cmake
+[0.131s] -- Up-to-date: /home/asl-u22/ur5_simple_ws/install/ur_controllers/share/ur_controllers/package.xml
+[0.131s] Invoked command in '/home/asl-u22/ur5_simple_ws/build/ur_controllers' returned '0': CMAKE_PREFIX_PATH=/home/asl-u22/ur5_simple_ws/install/ur_dashboard_msgs:/home/asl-u22/ur5_simple_ws/install/simple_workcell_moveit_config:/home/asl-u22/ur5_simple_ws/install/ur:/home/asl-u22/ur5_simple_ws/install/ur_calibration:/home/asl-u22/ur5_simple_ws/install/ur_robot_driver:/home/asl-u22/ur5_simple_ws/install/ur_bringup:/home/asl-u22/ur5_simple_ws/install/ur_controllers:/home/asl-u22/ur5_simple_ws/install/ur_moveit_config:/home/asl-u22/ur5_simple_ws/install/simple_workcell_description:/opt/ros/humble LD_LIBRARY_PATH=/home/asl-u22/ur5_simple_ws/install/ur_dashboard_msgs/lib:/home/asl-u22/ur5_simple_ws/install/ur_robot_driver/lib:/home/asl-u22/ur5_simple_ws/install/ur_controllers/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/asl-u22/ur5_simple_ws/build/ur_controllers

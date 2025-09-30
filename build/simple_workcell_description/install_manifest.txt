@@ -1,0 +1,16 @@
+/home/asl-u22/ur5_simple_ws/install/simple_workcell_description/share/simple_workcell_description/urdf/simple_workcell.urdf.xacro
+/home/asl-u22/ur5_simple_ws/install/simple_workcell_description/share/ament_index/resource_index/package_run_dependencies/simple_workcell_description
+/home/asl-u22/ur5_simple_ws/install/simple_workcell_description/share/ament_index/resource_index/parent_prefix_path/simple_workcell_description
+/home/asl-u22/ur5_simple_ws/install/simple_workcell_description/share/simple_workcell_description/environment/ament_prefix_path.sh
+/home/asl-u22/ur5_simple_ws/install/simple_workcell_description/share/simple_workcell_description/environment/ament_prefix_path.dsv
+/home/asl-u22/ur5_simple_ws/install/simple_workcell_description/share/simple_workcell_description/environment/path.sh
+/home/asl-u22/ur5_simple_ws/install/simple_workcell_description/share/simple_workcell_description/environment/path.dsv
+/home/asl-u22/ur5_simple_ws/install/simple_workcell_description/share/simple_workcell_description/local_setup.bash
+/home/asl-u22/ur5_simple_ws/install/simple_workcell_description/share/simple_workcell_description/local_setup.sh
+/home/asl-u22/ur5_simple_ws/install/simple_workcell_description/share/simple_workcell_description/local_setup.zsh
+/home/asl-u22/ur5_simple_ws/install/simple_workcell_description/share/simple_workcell_description/local_setup.dsv
+/home/asl-u22/ur5_simple_ws/install/simple_workcell_description/share/simple_workcell_description/package.dsv
+/home/asl-u22/ur5_simple_ws/install/simple_workcell_description/share/ament_index/resource_index/packages/simple_workcell_description
+/home/asl-u22/ur5_simple_ws/install/simple_workcell_description/share/simple_workcell_description/cmake/simple_workcell_descriptionConfig.cmake
+/home/asl-u22/ur5_simple_ws/install/simple_workcell_description/share/simple_workcell_description/cmake/simple_workcell_descriptionConfig-version.cmake
+/home/asl-u22/ur5_simple_ws/install/simple_workcell_description/share/simple_workcell_description/package.xml

@@ -1,0 +1,13 @@
+/**:
+  ros__parameters:
+    planning_pipelines:
+      ompl:
+        planner_configs:
+          - RRTConnectkConfigDefault
+        ur_manipulator:
+          planner_configs:
+            - RRTConnectkConfigDefault
+    planner_configs:
+      RRTConnectkConfigDefault:
+        type: geometric::RRTConnect
+        range: 0.0

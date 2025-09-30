@@ -1,0 +1,41 @@
+-- The C compiler identification is GNU 12.3.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/asl-u22/ur5_simple_ws/build/simple_workcell_description
+-- Install configuration: ""
+-- Installing: /home/asl-u22/ur5_simple_ws/install/simple_workcell_description/share/simple_workcell_description/launch
+-- Installing: /home/asl-u22/ur5_simple_ws/install/simple_workcell_description/share/simple_workcell_description/rviz
+-- Installing: /home/asl-u22/ur5_simple_ws/install/simple_workcell_description/share/simple_workcell_description/urdf
+-- Installing: /home/asl-u22/ur5_simple_ws/install/simple_workcell_description/share/simple_workcell_description/urdf/simple_workcell.urdf.xacro
+-- Installing: /home/asl-u22/ur5_simple_ws/install/simple_workcell_description/share/simple_workcell_description/urdf/workcell_for_moveit.urdf.xacro
+-- Installing: /home/asl-u22/ur5_simple_ws/install/simple_workcell_description/share/ament_index/resource_index/package_run_dependencies/simple_workcell_description
+-- Installing: /home/asl-u22/ur5_simple_ws/install/simple_workcell_description/share/ament_index/resource_index/parent_prefix_path/simple_workcell_description
+-- Installing: /home/asl-u22/ur5_simple_ws/install/simple_workcell_description/share/simple_workcell_description/environment/ament_prefix_path.sh
+-- Installing: /home/asl-u22/ur5_simple_ws/install/simple_workcell_description/share/simple_workcell_description/environment/ament_prefix_path.dsv
+-- Installing: /home/asl-u22/ur5_simple_ws/install/simple_workcell_description/share/simple_workcell_description/environment/path.sh
+-- Installing: /home/asl-u22/ur5_simple_ws/install/simple_workcell_description/share/simple_workcell_description/environment/path.dsv
+-- Installing: /home/asl-u22/ur5_simple_ws/install/simple_workcell_description/share/simple_workcell_description/local_setup.bash
+-- Installing: /home/asl-u22/ur5_simple_ws/install/simple_workcell_description/share/simple_workcell_description/local_setup.sh
+-- Installing: /home/asl-u22/ur5_simple_ws/install/simple_workcell_description/share/simple_workcell_description/local_setup.zsh
+-- Installing: /home/asl-u22/ur5_simple_ws/install/simple_workcell_description/share/simple_workcell_description/local_setup.dsv
+-- Installing: /home/asl-u22/ur5_simple_ws/install/simple_workcell_description/share/simple_workcell_description/package.dsv
+-- Installing: /home/asl-u22/ur5_simple_ws/install/simple_workcell_description/share/ament_index/resource_index/packages/simple_workcell_description
+-- Installing: /home/asl-u22/ur5_simple_ws/install/simple_workcell_description/share/simple_workcell_description/cmake/simple_workcell_descriptionConfig.cmake
+-- Installing: /home/asl-u22/ur5_simple_ws/install/simple_workcell_description/share/simple_workcell_description/cmake/simple_workcell_descriptionConfig-version.cmake
+-- Installing: /home/asl-u22/ur5_simple_ws/install/simple_workcell_description/share/simple_workcell_description/package.xml
