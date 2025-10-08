@@ -28,7 +28,7 @@ Stack trace indicates:
 ```
 rviz_common::properties::PropertyTreeModel::propertyHiddenChanged()
 ```
-This happens during **RViz GUI rendering**, not URDF parsing.
+This happens during **RViz GUI rendering**, not URDF parsing but why?
 
 ---
 
